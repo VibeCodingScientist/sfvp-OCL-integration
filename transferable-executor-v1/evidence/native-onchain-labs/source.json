@@ -1,0 +1,9 @@
+{
+  "authorityVersionAtAcceptance": 1,
+  "evidence": "0x3454638941b82e7b3ea7d01edcd5e932f1cc9cbb217d9917a9ac1b0cce7acfa6",
+  "executor": "0xaFd839d64040a1ea2Fd8642D3Ceb6bbE93Dbd30f",
+  "paidUnits": 100,
+  "policy": "0x349addcab0cfeca5faa8aa50e6fe44428d53c6fca3e76675f0e677a44e16506b",
+  "settlements": 1,
+  "terms": "0xd51f0059ccba7e40bb26aadb32e8321e29da2e0b33b1c746e9d3be5e56f777e1"
+}

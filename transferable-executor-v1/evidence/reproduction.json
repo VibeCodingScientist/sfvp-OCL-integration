@@ -1,0 +1,56 @@
+{
+  "testedCommit": "62c7702197da0e70c251318b02e2408c076cb817",
+  "source": "Fresh GitHub source archive with previously staged dependencies",
+  "host": "Linux AArch64",
+  "workers": 1,
+  "runs": {
+    "reference": {
+      "matchedSHA256": {
+        "source.json": "4def9ac72e935b61ccb5b0263ca0ed05c158a8a5ca082d200901212cf83906d2",
+        "checkpoint.txt": "646faf064981d9d6c9286ebceff146518d40b53904020dcca6f9184377879049",
+        "destination.json": "53a0200e3f822a0536d357a67de3778021f2b86ca11cd43ed2126ef88a3b61da"
+      },
+      "tests": [
+        "[PASS] testSourceExport() (gas: 223360)",
+        "[PASS] testDestinationAfterSourceStops() (gas: 597567)"
+      ],
+      "peakSampledOwnedBytes": 36140000
+    },
+    "onchain-labs": {
+      "matchedSHA256": {
+        "source.json": "a803e257a13c895a8c211245e576e18fb3c5c3f7a4b2c8f350f9974349e77899",
+        "checkpoint.txt": "11ccb99d1d639db7a97bd48ee0162134ec43923553f94e796d5eddb4e5f0c8bc",
+        "destination.json": "d1cb2d0e4cd45d28f1a8be2f140eff51afd9a46cf9ea3b8cd93324b1e50008a8"
+      },
+      "tests": [
+        "[PASS] testSourceExport() (gas: 296449)",
+        "[PASS] testDestinationAfterSourceStops() (gas: 1020441)"
+      ],
+      "peakSampledOwnedBytes": 38645188
+    },
+    "native-reference": {
+      "matchedSHA256": {
+        "source.json": "9d629ce82202a1199d77c7a844fb6716f2a7556fd52395f05cc377464b970f6d",
+        "checkpoint.txt": "9a02ad20ca069d47cc70859fb9922ee3946c9b01ccbb49c58b6c3319516fbcdd",
+        "destination.json": "05afb2dde8868c14b42ee9e318160d778fa94a179a9c0d92c1e650e52b216299"
+      },
+      "tests": [
+        "[PASS] testNativeSourceExport() (gas: 2310835)",
+        "[PASS] testNativeDestinationAfterSourceStops() (gas: 4001603)"
+      ],
+      "peakSampledOwnedBytes": 36386947
+    },
+    "native-onchain-labs": {
+      "matchedSHA256": {
+        "source.json": "2a8153c4d93b9f9311ff6cbd857d0cd9f5e42ff936c8d7717da63c65b6adb09d",
+        "checkpoint.txt": "cf1e9d98521884899de4190817252c24d6b113f0b6c3d57d09889defc503e39d",
+        "destination.json": "dc6a9b7bb1e0df73bf55dc3d505bcc748ebd1fc07d31cd7dcf8d11ee2373adda"
+      },
+      "tests": [
+        "[PASS] testNativeSourceExport() (gas: 2438184)",
+        "[PASS] testNativeDestinationAfterSourceStops() (gas: 4428336)"
+      ],
+      "peakSampledOwnedBytes": 39119539
+    }
+  }
+}

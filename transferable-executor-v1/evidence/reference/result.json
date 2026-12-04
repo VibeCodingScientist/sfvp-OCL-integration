@@ -1,0 +1,23 @@
+{
+  "implementation": "reference",
+  "sourceProcessExitedBeforeDestination": true,
+  "sourceExportSHA256": "4def9ac72e935b61ccb5b0263ca0ed05c158a8a5ca082d200901212cf83906d2",
+  "destinationSourceTransport": "sealed export only",
+  "source": {
+    "authorityVersionAtAcceptance": 1,
+    "executor": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+    "paidUnits": 100,
+    "settlements": 1,
+    "terms": "0x8072c5a96cc3d1f60d5147a9796773d285376d12fdb2679f35e18c3bccaa3a24"
+  },
+  "destination": {
+    "authorityVersion": 4,
+    "executor": "0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f",
+    "paidUnits": 100,
+    "reserves": 0,
+    "settlements": 1,
+    "sourceCheckpoint": "0x4def9ac72e935b61ccb5b0263ca0ed05c158a8a5ca082d200901212cf83906d2"
+  },
+  "peakSampledOwnedBytes": 15406078,
+  "scope": "Synthetic fixture ledger and isolated Foundry EVM processes"
+}

@@ -1,0 +1,42 @@
+{
+  "runs": [
+    "reference",
+    "onchain-labs",
+    "native-reference",
+    "native-onchain-labs"
+  ],
+  "sha256": {
+    "README.md": "3f5e0b542455ea23867cf77752943812f8a07dc9dab3d6acaece9d48609c844a",
+    "contracts/ExecutorAuthority.sol": "9c13a96db8cca0c08c1a6d552bf4d74e6a08554f6d534e8fd3e66e28e543ddc2",
+    "evidence/environment.json": "f08573741a11f10375993ea26f182a2ce4c2e2a3c1134344b6c7e70fb80756f2",
+    "evidence/native-onchain-labs/checkpoint.txt": "cf1e9d98521884899de4190817252c24d6b113f0b6c3d57d09889defc503e39d",
+    "evidence/native-onchain-labs/destination.json": "dc6a9b7bb1e0df73bf55dc3d505bcc748ebd1fc07d31cd7dcf8d11ee2373adda",
+    "evidence/native-onchain-labs/result.json": "d66b7b5c9a79c617908730813b797f6ca7e7fc761184cd2598b720d005506baf",
+    "evidence/native-onchain-labs/source.json": "2a8153c4d93b9f9311ff6cbd857d0cd9f5e42ff936c8d7717da63c65b6adb09d",
+    "evidence/native-reference/checkpoint.txt": "9a02ad20ca069d47cc70859fb9922ee3946c9b01ccbb49c58b6c3319516fbcdd",
+    "evidence/native-reference/destination.json": "05afb2dde8868c14b42ee9e318160d778fa94a179a9c0d92c1e650e52b216299",
+    "evidence/native-reference/result.json": "95fbf3e5367c72d5a9f0e4489037f24857a819ac360289be9f707b6fae8404f1",
+    "evidence/native-reference/source.json": "9d629ce82202a1199d77c7a844fb6716f2a7556fd52395f05cc377464b970f6d",
+    "evidence/onchain-labs/checkpoint.txt": "11ccb99d1d639db7a97bd48ee0162134ec43923553f94e796d5eddb4e5f0c8bc",
+    "evidence/onchain-labs/destination.json": "d1cb2d0e4cd45d28f1a8be2f140eff51afd9a46cf9ea3b8cd93324b1e50008a8",
+    "evidence/onchain-labs/result.json": "e2c663572b2ebfe4d7ca2dbdf4f6841f564f6ac1ecff87b15108c17da7f61fe4",
+    "evidence/onchain-labs/source.json": "a803e257a13c895a8c211245e576e18fb3c5c3f7a4b2c8f350f9974349e77899",
+    "evidence/phases.json": "9b30abad5f3e3a89bbbd104709f9794d0cc6477c32069d5a13082f39b0e91643",
+    "evidence/reference/checkpoint.txt": "646faf064981d9d6c9286ebceff146518d40b53904020dcca6f9184377879049",
+    "evidence/reference/destination.json": "53a0200e3f822a0536d357a67de3778021f2b86ca11cd43ed2126ef88a3b61da",
+    "evidence/reference/result.json": "934e4df22bd45abacc5bad25db9e990ac248c0bc63033c8ed61e967e8bd041a2",
+    "evidence/reference/source.json": "4def9ac72e935b61ccb5b0263ca0ed05c158a8a5ca082d200901212cf83906d2",
+    "evidence/reproduction.json": "64f63510341d740373b8011d59b754cf549c1bfa0352011934529a9442415ad3",
+    "foundry.toml": "c950f5409f7992ef8502b5e96ce5d5478ee638eb79646df4c6b00d96b44142ff",
+    "implementations/onchain-labs/OnchainLabs.t.sol": "10cd2e4bc9db476c78e52cd69ce4d8febd5ad11647d2fae6f60684e6002ffb92",
+    "native/NativeHandoff.sol": "00031671e34a71ee5b1a28a3250f67a01869b8df4b8650affbd096bc134519d3",
+    "native/NativeOnchainLabs.t.sol": "6750fbe6518973eee9e2595bf9b25a648d9355e2edf4b2362f2f7d6fd034bb4d",
+    "native/NativeReference.t.sol": "fe9b0810c99366fd7a9daaa90fee0ff2b6a19a5a7ade1308b50a9de687f1d3e6",
+    "scripts/prepare_labs.py": "338771490a18151c01a059252fcdb251faa15cefd7a09882078179a555a71a0c",
+    "scripts/prepare_native.py": "7ad3b9c1a27f0a02fcd40a79e184ad6167d8daf9519557d0cbf367e8b03860b4",
+    "scripts/run_pair.py": "f287c275301227a6226e50680ae6a5dcd2a6e2b7779d7149b6fe5a9bedfc75c3",
+    "scripts/verify_dossier.py": "109fde5eb548132b0aec294b24f65d0191727999d42f135f30f502dcf0937108",
+    "tests/HandoffFixture.sol": "96ef62e9eec5f7a5f575ade09c6db47507e8fea1934f1243125c51a92fe3cce7",
+    "tests/Reference.t.sol": "983bcfe69322781978697edc0014f2d16bcdc89e69505b393d9db7df4d1f9885"
+  }
+}

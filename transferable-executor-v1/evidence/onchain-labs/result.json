@@ -1,0 +1,23 @@
+{
+  "implementation": "onchain-labs",
+  "sourceProcessExitedBeforeDestination": true,
+  "sourceExportSHA256": "a803e257a13c895a8c211245e576e18fb3c5c3f7a4b2c8f350f9974349e77899",
+  "destinationSourceTransport": "sealed export only",
+  "source": {
+    "authorityVersionAtAcceptance": 1,
+    "executor": "0xaFd839d64040a1ea2Fd8642D3Ceb6bbE93Dbd30f",
+    "paidUnits": 100,
+    "settlements": 1,
+    "terms": "0x8072c5a96cc3d1f60d5147a9796773d285376d12fdb2679f35e18c3bccaa3a24"
+  },
+  "destination": {
+    "authorityVersion": 4,
+    "executor": "0xaFd839d64040a1ea2Fd8642D3Ceb6bbE93Dbd30f",
+    "paidUnits": 100,
+    "reserves": 0,
+    "settlements": 1,
+    "sourceCheckpoint": "0xa803e257a13c895a8c211245e576e18fb3c5c3f7a4b2c8f350f9974349e77899"
+  },
+  "peakSampledOwnedBytes": 27682194,
+  "scope": "Synthetic fixture ledger and isolated Foundry EVM processes"
+}

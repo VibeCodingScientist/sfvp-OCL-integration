@@ -1,0 +1,14 @@
+{
+  "host": "Linux AArch64",
+  "forge": "1.8.6",
+  "forgeSHA256": "888ca0521728df3405e7cf72e1d4a5acfa569508dd74492401e907b5345ef597",
+  "solc": "0.8.33+commit.64118f21",
+  "solcSHA256": "9e34cfb916a75bdd641b1e706d538afe9fb4471ae6105a9077e7908a058df959",
+  "labsSource": "d399cdea66b6e91fb0fa2dd15e99abb8293da9b9",
+  "originalLabNFTSHA256": "c50796688b47cd5d6a07d0a0f94244f299d32e6890bfaf25d238a13f850c4f4d",
+  "instrumentedLabNFTSHA256": "04734140128ab8e1a386a8626dc38cb587520d2d8f0b3a6058bb2092b666e8e2",
+  "nativeSourceCommit": "fd64b2f07262f0d59d85d37af8df9cfe4a466e3b",
+  "nativeSourcePath": "study/v72/contracts/src/SFVPHandoff.sol",
+  "nativeSourceSHA256": "033eafe7816a06f7e1b2355a20ae09f143825458a5cff1130556c6a09e46a578",
+  "nativeDerivedSHA256": "54047e6bdbff7579e323480c2fe4efcdeff86c610abd5ecc374f6e66667aeb60"
+}

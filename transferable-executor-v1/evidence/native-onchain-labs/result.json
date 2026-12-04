@@ -1,0 +1,25 @@
+{
+  "implementation": "onchain-labs",
+  "sourceProcessExitedBeforeDestination": true,
+  "sourceExportSHA256": "2a8153c4d93b9f9311ff6cbd857d0cd9f5e42ff936c8d7717da63c65b6adb09d",
+  "destinationSourceTransport": "sealed export only",
+  "source": {
+    "authorityVersionAtAcceptance": 1,
+    "evidence": "0x3454638941b82e7b3ea7d01edcd5e932f1cc9cbb217d9917a9ac1b0cce7acfa6",
+    "executor": "0xaFd839d64040a1ea2Fd8642D3Ceb6bbE93Dbd30f",
+    "paidUnits": 100,
+    "policy": "0x349addcab0cfeca5faa8aa50e6fe44428d53c6fca3e76675f0e677a44e16506b",
+    "settlements": 1,
+    "terms": "0xd51f0059ccba7e40bb26aadb32e8321e29da2e0b33b1c746e9d3be5e56f777e1"
+  },
+  "destination": {
+    "authorityVersion": 4,
+    "executor": "0xaFd839d64040a1ea2Fd8642D3Ceb6bbE93Dbd30f",
+    "paidUnits": 100,
+    "reserves": 0,
+    "settlements": 1,
+    "sourceCheckpoint": "0x2a8153c4d93b9f9311ff6cbd857d0cd9f5e42ff936c8d7717da63c65b6adb09d"
+  },
+  "peakSampledOwnedBytes": 31393713,
+  "scope": "Versioned native SFVP derivative in isolated Foundry EVM processes"
+}

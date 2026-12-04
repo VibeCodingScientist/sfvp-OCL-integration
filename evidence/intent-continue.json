@@ -1,0 +1,25 @@
+{
+  "childTermsHash": "0xc5a0ddef08359f1a638e2127ded161166c82a38add0707f666483ba3b88ef98a",
+  "decision": "CONTINUE",
+  "destinationDomain": {
+    "chainId": 31337,
+    "name": "SFVP",
+    "verifyingContract": "0x5d08973E1f8827e9702dB32533a3C7d46678765E",
+    "version": "0.1"
+  },
+  "file": {
+    "id": "synthetic:sfvp-parent-science",
+    "sha256": "0x52f615e60b33bafadef8599fa20fded08ea3f5e51f3e3c7bb49c18c836ddcddc",
+    "version": 1
+  },
+  "format": "sfvp-lab-decision/1",
+  "nonce": 2,
+  "parent": {
+    "checkpointDigest": "0x1254db198fc4e492b7ee1ab045c505f34c1c3697be54fdcf43ce9323054bdd6e",
+    "parentDigest": "0x00e14f2167328c04905974abaad56e07b18390d360bde3038075822151fe5905",
+    "parentEvidenceHash": "0x48b1ce14e8ce7bf42d7c5404b7729557de0c058e7815c4877a9c27c317972dd7",
+    "parentPolicyHash": "0xe3a692741074c386094fe6be4017736cb9527f883e1f49ede01046bb3ff3257d",
+    "proofTier": "T0",
+    "sourceKind": "institutional"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "baseline": "fd64b2f07262f0d59d85d37af8df9cfe4a466e3b",
+  "controls": {
+    "differentDecisionDispatched": false,
+    "directSettlements": 1,
+    "labGatedSettlements": 1,
+    "matchingTermsAndAccounting": true,
+    "stopDispatched": false
+  },
+  "finalOutputBytes": 2201624,
+  "finishedUTC": "2026-11-19T07:21:47.261167+00:00",
+  "labBuild": {
+    "commit": "d399cdea66b6e91fb0fa2dd15e99abb8293da9b9",
+    "forgeSHA256": "888ca0521728df3405e7cf72e1d4a5acfa569508dd74492401e907b5345ef597",
+    "solcSHA256": "9e34cfb916a75bdd641b1e706d538afe9fb4471ae6105a9077e7908a058df959",
+    "soldeerLockSHA256": "a03de6b5ac9a4dbe9665c639559a60414cf6df0a4f25078befa1fbd5059c7017",
+    "traceKind": "Foundry VM event log"
+  },
+  "peakScope": "Bounded local integration. Lab action used a Foundry VM event.",
+  "referenceComparison": {
+    "referencesOnly": {
+      "missing": [
+        "agreed terms",
+        "original assent",
+        "assessment",
+        "settlement binding"
+      ],
+      "references": {
+        "file": {
+          "id": "synthetic:sfvp-parent-science",
+          "sha256": "0x52f615e60b33bafadef8599fa20fded08ea3f5e51f3e3c7bb49c18c836ddcddc",
+          "version": 1
+        },
+        "lab": "0x010100000000000000000000afd839d64040a1ea2fd8642d3ceb6bbe93dbd30f",
+        "settlementRecordHash": "0x1ad0e4f56250852bc53df80bd35dfabd50b2b86e8a80d1de6ea43ab24aef0900"
+      },
+      "status": "UNRESOLVED"
+    },
+    "scope": "Synthetic file and institutional payment references, evaluated by the adapter.",
+    "withVerifiedAgreement": {
+      "bindings": {
+        "checkpointDigest": "0x1254db198fc4e492b7ee1ab045c505f34c1c3697be54fdcf43ce9323054bdd6e",
+        "parentDigest": "0x00e14f2167328c04905974abaad56e07b18390d360bde3038075822151fe5905",
+        "parentEvidenceHash": "0x48b1ce14e8ce7bf42d7c5404b7729557de0c058e7815c4877a9c27c317972dd7",
+        "parentPolicyHash": "0xe3a692741074c386094fe6be4017736cb9527f883e1f49ede01046bb3ff3257d",
+        "proofTier": "T0",
+        "sourceKind": "institutional"
+      },
+      "references": {
+        "file": {
+          "id": "synthetic:sfvp-parent-science",
+          "sha256": "0x52f615e60b33bafadef8599fa20fded08ea3f5e51f3e3c7bb49c18c836ddcddc",
+          "version": 1
+        },
+        "lab": "0x010100000000000000000000afd839d64040a1ea2fd8642d3ceb6bbe93dbd30f",
+        "settlementRecordHash": "0x1ad0e4f56250852bc53df80bd35dfabd50b2b86e8a80d1de6ea43ab24aef0900"
+      },
+      "status": "VERIFIED_PARENT"
+    }
+  },
+  "resources": {
+    "capBytes": 134217728,
+    "freeFloorBytes": 9663676416,
+    "sampledMinimumFreeBytes": 10293035008,
+    "sampledPeakOwnedBytes": 107166115,
+    "workers": 1
+  },
+  "resumedBeforeLab": true,
+  "sourceStoppedBeforeVerification": true,
+  "status": "PASS",
+  "studyManifestSHA256": "24589472f6a690c27cee2c05791823895ed841f6a0fc4b6f4f6fe9e4f8782c73",
+  "studyRuntimeView": true,
+  "verifiedParent": {
+    "checkpointDigest": "0x1254db198fc4e492b7ee1ab045c505f34c1c3697be54fdcf43ce9323054bdd6e",
+    "parentDigest": "0x00e14f2167328c04905974abaad56e07b18390d360bde3038075822151fe5905",
+    "parentEvidenceHash": "0x48b1ce14e8ce7bf42d7c5404b7729557de0c058e7815c4877a9c27c317972dd7",
+    "parentPolicyHash": "0xe3a692741074c386094fe6be4017736cb9527f883e1f49ede01046bb3ff3257d",
+    "proofTier": "T0",
+    "sourceKind": "institutional"
+  }
+}

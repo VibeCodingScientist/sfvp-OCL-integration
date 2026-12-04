@@ -1,0 +1,90 @@
+{
+  "case": "one synthetic institutional parent, direct and Lab-gated successors, and withheld decisions",
+  "initialStagingReconstruction": {
+    "components": {
+      "adapterApproximation": 30636,
+      "fullStudy": 63192522,
+      "labBeforeDependencies": 2694607,
+      "runtime": 53546167,
+      "setupLogs": 1324,
+      "sfvpGit": 18162527
+    },
+    "estimatedBytes": 137627783,
+    "measurement": "File sizes reconstructed from tracked full study bytes and surviving stage files. Adapter code changed slightly after staging. The experiment peak was measured after trimming."
+  },
+  "labFixture": "1 passed, 0 failed, 0 skipped",
+  "resourceSamples": {
+    "capBytes": 134217728,
+    "freeFloorBytes": 9663676416,
+    "sampledMinimumFreeBytes": 10293035008,
+    "sampledPeakOwnedBytes": 107166115,
+    "workers": 1
+  },
+  "resumeReason": "Missing 0x prefix on a SHA-256 string before the Lab phase",
+  "runnerSHA256": "0a5e7534e7671b302ffa11ba35f02e04f82e6ea51d35d9bb523accd8364220ad",
+  "serverVersion": "Python 3.14.4",
+  "sourceAndDirectExecutions": 1,
+  "sourceStoppedBeforeDestinations": true,
+  "stages": {
+    "direct": {
+      "bondUnits": 0,
+      "feeShares": [
+        632211,
+        421474
+      ],
+      "feeUnits": 1053685,
+      "paidUnits": 1053685,
+      "scientificOutcome": "inconclusive",
+      "settlementCount": 1,
+      "sourceLookups": 0,
+      "termAndEvidenceBindings": {
+        "assessmentHash": "0x848b8b0b2325a89094c5c32904122d322541dccd6508436e54e9cb23fae18b41",
+        "evidenceHash": "0xd03d28894402dc2e955c8de666e3e288db9293ee8ae329f6c5dda8670d92ce22",
+        "termsHash": "0xc5a0ddef08359f1a638e2127ded161166c82a38add0707f666483ba3b88ef98a"
+      }
+    },
+    "lab-gated": {
+      "bondUnits": 0,
+      "feeShares": [
+        632211,
+        421474
+      ],
+      "feeUnits": 1053685,
+      "paidUnits": 1053685,
+      "scientificOutcome": "inconclusive",
+      "settlementCount": 1,
+      "sourceLookups": 0,
+      "termAndEvidenceBindings": {
+        "assessmentHash": "0x848b8b0b2325a89094c5c32904122d322541dccd6508436e54e9cb23fae18b41",
+        "evidenceHash": "0xd03d28894402dc2e955c8de666e3e288db9293ee8ae329f6c5dda8670d92ce22",
+        "termsHash": "0xc5a0ddef08359f1a638e2127ded161166c82a38add0707f666483ba3b88ef98a"
+      }
+    },
+    "source": {
+      "bondUnits": 0,
+      "feeShares": [
+        632211,
+        421474
+      ],
+      "feeUnits": 1053685,
+      "paidUnits": 1053685,
+      "scientificOutcome": "inconclusive",
+      "settlementCount": 1,
+      "sourceLookups": null,
+      "termAndEvidenceBindings": {
+        "assessmentHash": "0x1c2d97f5ff9dff9aaaf03265c810f644c520e43e2409e2258945714568055c7a",
+        "evidenceHash": "0x48b1ce14e8ce7bf42d7c5404b7729557de0c058e7815c4877a9c27c317972dd7",
+        "termsHash": "0x00171774a1643b91db89fe60d253db6dbaad1db6982f39e0f7ae876af773712c"
+      }
+    }
+  },
+  "status": "PASS",
+  "verifiers": {
+    "directA": "VERIFIED_LINEAGE",
+    "directB": "VERIFIED_LINEAGE",
+    "labGatedA": "VERIFIED_LINEAGE",
+    "labGatedB": "VERIFIED_LINEAGE",
+    "parentA": "VERIFIED_PARENT",
+    "parentB": "VERIFIED_PARENT"
+  }
+}

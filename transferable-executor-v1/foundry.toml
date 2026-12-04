@@ -1,0 +1,12 @@
+[profile.default]
+src = "contracts"
+test = "tests"
+out = "out"
+cache_path = "cache"
+auto_detect_remappings = false
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+evm_version = "prague"
+chain_id = 31337
+fs_permissions = [{ access = "read-write", path = "./evidence" }]
